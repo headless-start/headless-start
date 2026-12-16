@@ -43,7 +43,7 @@ Let's connect and build something impactful together! ✨
 
 **Tools & Frameworks**
 
-<p><img src="assets/tech-docker-1e62ba2f.svg" width="105" alt="Docker">&#8203;<img src="assets/tech-fastapi-e18dffc0.svg" width="108" alt="FastAPI">&#8203;<img src="assets/tech-streamlit-71c917f9.svg" width="119" alt="Streamlit">&#8203;<img src="assets/tech-github-actions-7f9ee3ce.svg" width="155" alt="GitHub Actions">&#8203;<img src="assets/tech-git-6cd53b12.svg" width="77" alt="Git">&#8203;<img src="assets/tech-linux-ddb8c296.svg" width="93" alt="Linux">&#8203;<img src="assets/tech-react-fef9337e.svg" width="96" alt="React">&#8203;<img src="assets/tech-tauri-6f2ee15a.svg" width="93" alt="Tauri"></p>
+<p><img src="assets/tech-docker-ef0c6a24.svg" width="105" alt="Docker">&#8203;<img src="assets/tech-fastapi-e18dffc0.svg" width="108" alt="FastAPI">&#8203;<img src="assets/tech-streamlit-71c917f9.svg" width="119" alt="Streamlit">&#8203;<img src="assets/tech-github-actions-7f9ee3ce.svg" width="155" alt="GitHub Actions">&#8203;<img src="assets/tech-git-6cd53b12.svg" width="77" alt="Git">&#8203;<img src="assets/tech-linux-ddb8c296.svg" width="93" alt="Linux">&#8203;<img src="assets/tech-react-fef9337e.svg" width="96" alt="React">&#8203;<img src="assets/tech-tauri-6f2ee15a.svg" width="93" alt="Tauri"></p>
 
 <!-- tech-stack:end -->
 
