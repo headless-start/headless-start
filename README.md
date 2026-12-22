@@ -19,7 +19,7 @@ Let's connect and build something impactful together! ✨
 
 <!-- socials:start -->
 
-<p><a href="https://ayushtiwari-ai.vercel.app"><img src="assets/social-portfolio-8981e85e.svg" width="169" alt="Portfolio"></a>&#8203;<a href="https://www.linkedin.com/in/headlessstart/"><img src="assets/social-linkedin-4e936cb8.svg" width="169" alt="LinkedIn"></a>&#8203;<a href="https://leetcode.com/u/headless_start/"><img src="assets/social-leetcode-d0f1377d.svg" width="169" alt="LeetCode"></a>&#8203;<a href="https://huggingface.co/headless-start"><img src="assets/social-hugging-face-88a2eb70.svg" width="169" alt="Hugging Face"></a>&#8203;<a href="mailto:ayushtiwariat99@gmail.com"><img src="assets/social-email-dc8e9a34.svg" width="170" alt="Email"></a></p>
+<p><a href="https://atiwari.vercel.app"><img src="assets/social-portfolio-8981e85e.svg" width="169" alt="Portfolio"></a>&#8203;<a href="https://www.linkedin.com/in/headlessstart/"><img src="assets/social-linkedin-4e936cb8.svg" width="169" alt="LinkedIn"></a>&#8203;<a href="https://leetcode.com/u/headless_start/"><img src="assets/social-leetcode-d0f1377d.svg" width="169" alt="LeetCode"></a>&#8203;<a href="https://huggingface.co/headless-start"><img src="assets/social-hugging-face-88a2eb70.svg" width="169" alt="Hugging Face"></a>&#8203;<a href="mailto:ayushtiwariat99@gmail.com"><img src="assets/social-email-dc8e9a34.svg" width="170" alt="Email"></a></p>
 
 <!-- socials:end -->
 

@@ -37,7 +37,7 @@ OWNER = os.environ.get("PROFILE_OWNER", "headless-start")
 TOKEN = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
 STALE_HOURS = 24
 FEED_HOURS = 72
-SITE = "https://ayushtiwari-ai.vercel.app"
+SITE = "https://atiwari.vercel.app"
 # path -> something the response must contain
 SITE_PAGES = {"/": b"Ayush", "/de": b"Ayush", "/Ayush_Tiwari_CV.pdf": b"%PDF"}
 
